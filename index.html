@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>To-Do App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container">
+    <h1>Mis tareas</h1>
+
+    <form id="form-tarea">
+      <input type="text" id="input-tarea" name="input-tarea" placeholder="Escribir tarea..." />
+      <button type="submit">Agregar</button>
+    </form>
+
+    <div class="filtros">
+      <button data-filtro="todas">Todas</button>
+      <button data-filtro="pendientes">Pendientes</button>
+      <button data-filtro="completadas">Completadas</button>
+    </div>
+
+    <ul id="lista-tareas"></ul>
+
+    <p id="contador"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
